@@ -1,0 +1,264 @@
+/* ============================================================
+   Boîte à outils pour traverser la psychiatrie — style.css
+   Thème : « Automne » — palette inspirée de la nature en automne
+   (châtaigne, rouille, mousse, ciel d'octobre, ocre, lierre tardif)
+   -> Généré par IA
+   ============================================================ */
+
+:root {
+  /* Fond et encre */
+  --bg: #faf7f2;            /* papier crème, automne doux */
+  --card: #fffdf9;          /* carte papier vieux */
+  --ink: #3a2e26;           /* brun sépia, encre de châtaigne */
+  --muted: #8a7c6e;         /* taupe bois flotté */
+
+  /* Primaire — rouille automnale (titres, badges) */
+  --primary: #b3541e;
+  --primary-dark: #8f3f13;
+
+  /* Accents secondaires — bleus/gris froids pour équilibre thermique */
+  --accent: #4a6b52;
+  --accent-soft: #eee7dd;   /* lin écru, fonds de bandeau */
+  --moss: #4a6b52;
+  --sky: #46698f;
+  --sky-bg: #e7eef4;        /* ciel d'octobre */
+
+  /* Fonctionnels — réutilisés sur les encadrés */
+  --green: #4a6b52;         /* mousse des sous-bois */
+  --green-bg: #eaf0e7;
+  --blue: #46698f;          /* pluie d'octobre */
+  --blue-bg: #e7eef4;
+  --amber: #a6711c;         /* ocre des lichens */
+  --amber-bg: #f7eeda;
+  --red: #a83c3c;           /* houx des dernières feuilles */
+  --red-bg: #f7e5e3;
+  --line: #e6dfd2;          /* fil d'araignée doré */
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.68;
+  padding: 2.5rem 1.4rem 4rem;
+  max-width: 760px;
+  margin: 0 auto;
+  font-size: 1.03rem;
+}
+
+h1, h2, h3, .label, footer, .subtitle, .num {
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", sans-serif;
+}
+
+/* ---------- Header ---------- */
+
+header {
+  text-align: center;
+  margin-bottom: 2.4rem;
+}
+
+header h1 {
+  color: var(--primary);
+  font-size: clamp(1.6rem, 5vw, 2.2rem);
+  line-height: 1.25;
+  margin-bottom: .5rem;
+}
+
+header .subtitle {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+/* ---------- Sections génériques ---------- */
+
+section { margin-bottom: 1.1rem; }
+
+h2 {
+  font-size: 1.05rem;
+  color: var(--primary-dark);
+  margin: 1.6rem 0 .7rem;
+}
+
+main > section.tool { margin-bottom: 1.15rem; }
+
+/* ---------- Carte "à qui" ---------- */
+
+.about-audience {
+  background: var(--accent-soft);
+  border-left: 5px solid var(--primary);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.4rem;
+  margin-bottom: 2.2rem;
+}
+
+.about-audience h2 { margin-top: 0; }
+
+.about-audience ul {
+  margin: .6rem 0 .8rem 1.4rem;
+}
+
+.about-audience li { margin-bottom: .45rem; }
+
+.about-audience .not-for {
+  font-size: .93rem;
+  color: var(--muted);
+  border-top: 1px dashed var(--primary);
+  padding-top: .7rem;
+  margin-top: .8rem;
+}
+
+/* ---------- Cartes outils ---------- */
+
+.tool {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.05rem 1.2rem .9rem;
+  box-shadow: 0 1px 3px rgba(139, 100, 62, .08);
+}
+
+.tool h3 {
+  font-size: 1rem;
+  color: var(--primary);
+  margin-bottom: .45rem;
+  display: flex;
+  align-items: baseline;
+  gap: .55rem;
+  line-height: 1.4;
+}
+
+.num {
+  flex-shrink: 0;
+  font-size: .74rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--primary);
+  border-radius: 999px;
+  padding: .1rem .55rem;
+}
+
+.tool p {
+  font-size: .96rem;
+  margin: .35rem 0;
+}
+
+/* ---------- Encadrés internes ---------- */
+
+.howto,
+.why,
+.honest {
+  border-radius: 8px;
+  padding: .6rem .85rem;
+  margin: .6rem 0 .2rem;
+  font-size: .92rem;
+}
+
+.howto { background: var(--green-bg); border-left: 3px solid var(--green); }
+.why   { background: var(--sky-bg); border-left: 3px solid var(--sky); }
+.honest{ background: var(--amber-bg); border-left: 3px solid var(--amber); }
+
+.label {
+  display: block;
+  font-size: .74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .35px;
+  margin-bottom: .18rem;
+}
+
+.howto  .label { color: var(--green); }
+.why    .label { color: var(--sky); }
+.honest .label { color: var(--amber); }
+
+/* ---------- Blocs bas de page ---------- */
+
+.note-not-diagnosis,
+.closing {
+  border-radius: var(--radius);
+  padding: 1.1rem 1.3rem;
+  margin: 1.6rem 0 1.2rem;
+}
+
+.note-not-diagnosis {
+  background: var(--amber-bg);
+  border-left: 5px solid var(--amber);
+}
+
+.note-not-diagnosis h2 { color: var(--amber); margin-top: 0; }
+
+.closing {
+  background: var(--green-bg);
+  border-left: 5px solid var(--green);
+}
+
+.closing h2 { color: var(--green); margin-top: 0; }
+
+.urgent-numbers {
+  background: var(--red-bg);
+  border: 1px solid #e0bcbc;
+  border-left: 5px solid var(--red);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.3rem;
+  margin: 1.6rem 0 1.4rem;
+}
+
+.urgent-numbers h2 { color: var(--red); margin-top: 0; }
+
+.urgent-numbers ul {
+  margin: .5rem 0 0 1.4rem;
+}
+
+.urgent-numbers li { margin-bottom: .35rem; }
+
+/* ---------- Footer ---------- */
+
+footer {
+  margin-top: 2.4rem;
+  border-top: 2px solid var(--line);
+  padding-top: 1rem;
+  font-size: .8rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+footer p { margin-bottom: .4rem; }
+
+/* ---------- Print ---------- */
+
+@media print {
+  body {
+    background: #fff;
+    padding: 1rem;
+    max-width: none;
+    font-size: 10.5pt;
+  }
+  .tool,
+  .about-audience,
+  .urgent-numbers,
+  .note-not-diagnosis,
+  .closing {
+    break-inside: avoid;
+    box-shadow: none;
+  }
+  .urgent-numbers {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 480px) {
+  body {
+    padding: 1.6rem 1rem 3rem;
+  }
+  .tool {
+    padding: .9rem 1rem .75rem;
+  }
+  .tool h3 { font-size: .95rem; }
+}

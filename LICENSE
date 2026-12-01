@@ -1,21 +1,36 @@
-MIT License
+Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+===========================================================
 
-Copyright (c) 2026 Nadir Felder
+Ce contenu est protégé par la licence Creative Commons Attribution-NonCommercial 4.0 International.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Vous êtes libre de :
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+  - Partager — copier, distribuer et communiquer le contenu par tous moyens et sous tous formats ;
+  - Adapter — remixer, transformer et créer à partir du contenu.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Selon les conditions suivantes :
+
+  - Attribution — Vous devez créditer le contenu, intégrer un lien vers la licence et indiquer si des modifications ont été effectuées. Vous devez faire cela de manière raisonnable, mais sans suggérer que l'auteur vous soutient ou soutient votre utilisation.
+  - NonCommercial — Vous ne pouvez pas utiliser le contenu à des fins commerciales.
+
+Vous n'êtes pas autorisé à :
+
+  - Appliquer des conditions légales ou des mesures techniques qui restreignent légalement autrui de faire tout ce que la licence permet.
+
+Aucune garantie supplémentaire :
+
+  - Cette licence n'accorde pas de permissions qui viendraient se cumuler avec celles des autres licences applicables, notamment le droit à la vie privée et les droits moraux. Le responsable du contenu pourrait décider de vous en accorder à travers un contrat séparé.
+
+Note complète (texte juridique intégral) :
+
+Vous pouvez consulter le texte juridique complet de cette licence à l'adresse officielle :
+https://creativecommons.org/licenses/by-nc/4.0/legalcode.fr
+
+---------------------------------------------------------------------
+COMMENT CREDITER CE CONTENU (suggestion, conforme aux exigences de la licence) :
+
+  « Boîte à outils pour traverser la psychiatrie » par Nadir,
+  disponible sous licence CC BY-NC 4.0.
+  Source : https://github.com/nadnone/psychiatry-toolbox
+
+---------------------------------------------------------------------
